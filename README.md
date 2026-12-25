@@ -31,3 +31,14 @@ This AI can make the internet a safer and kinder place. It can protect people fr
 
 ## Future Plans
 In the future, I want to add support for Roman Urdu comments, detect sarcasm, and give users a warning to rewrite their comment in a polite way instead of just blocking it.
+Ab error samajh aa gaya. Course ko README mein ek khaas heading chahiye: `## Summary`
+
+Tumne `#` hata diye thay, is liye wo mil nahi rahi.
+
+GitHub walay tab par wapas jao aur ye karo:
+
+1. *README.md* ke saamne pencil ✏️ walay icon par click karo
+2. Text ke bilkul end par jao, sab se neeche
+3. Wahan ye paste kar do:
+## Summary
+My project is a Toxic Comment Detector that uses AI to automatically detect abusive and hateful comments on social media. It will help make online platforms safer by hiding toxic comments and protecting users from bullying and harassment.
